@@ -81,7 +81,7 @@ showTL(2);highlight("wittenberg",true);
 
 if($("#people-grid")){
 /* people */
-var era={wycliffe:"fore",hus:"fore",luther:"ref",zwingli:"ref",tyndale:"ref",calvin:"ref",knox:"ref",perkins:"pur",owen:"pur",bunyan:"pur",henry:"pur",edwards:"pur",tennent:"pur",whitefield:"pur"};
+var era={wycliffe:"fore",hus:"fore",luther:"ref",zwingli:"ref",tyndale:"ref",calvin:"ref",knox:"ref",perkins:"pur",owen:"pur",bunyan:"pur",henry:"pur",edwards:"pur",tennent:"pur",whitefield:"pur",brainerd:"pur"};
 var pg=$("#people-grid");
 S.people.forEach(function(p){var c=el("div",{class:"person","data-era":era[p.id]});
   c.innerHTML='<button class="flip" aria-pressed="false" aria-label="'+p.n+', show biography"><span class="face front"><img src="./assets/people/'+p.id+'.jpg" alt="Portrait of '+p.n+'" loading="lazy"><span class="cap"><b>'+p.n+'</b><small>'+p.d+'</small></span></span><span class="face back"><small class="kicker">'+p.role+'</small><b>'+p.n+'</b><small>'+p.d+'</small><span class="bio">'+p.bio+'</span></span></button><a class="src" href="'+p.src+'" target="_blank" rel="noopener">Biography</a>';
