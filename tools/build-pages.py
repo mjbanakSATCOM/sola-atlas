@@ -5,8 +5,12 @@ import re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 idx = (root/'index.html').read_text()
 head = idx[:idx.index('</head>')]
+# home-only tags: canonical and WebSite JSON-LD must not leak into the sub pages
+head = re.sub(r'<link rel="stylesheet" href="\./reformation-day\.css[^>]*>\n?', '', head)
+head = re.sub(r'<link rel="canonical"[^>]*>\n?', '', head)
+head = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', head, flags=re.S)
 header = idx[idx.index('<header class="topbar">'):idx.index('</header>')+9]
-scripts = re.findall(r'<script src="\./(?:data|map-data|app|museum)\.js[^"]*" defer></script>', idx)
+scripts = re.findall(r'<script src="\./(?:data|map-data|app|museum|mobile)\.js[^"]*" defer></script>', idx)
 def section(i):
     m = re.search(r'<section[^>]*id="%s"[^>]*>.*?\n</section>' % i, idx, re.S)
     return m.group(0)
@@ -30,7 +34,7 @@ for slug,(title,desc,ids,img) in PAGES.items():
     hd = header.replace('href="#top"', 'href="./"')
     hd = re.sub(r'href="#([\w-]+)"', r'href="./#\1"', hd)
     hd = hd.replace('</nav>', '  <span class="nav-pages">'+links+'</span>\n  </nav>')
-    body = '\n\n'.join(section(i) for i in ids)
+    body = '<h1 class="sr-only">%s — Reformed Atlas</h1>\n' % title.replace('&','&amp;') + '\n\n'.join(section(i) for i in ids)
     back = ' · '.join('<a href="./#%s">See it in the full atlas</a>' % ids[-1:] [0] for _ in [0])
     out = (h + '</head>\n<body class="subpage">\n<a class="skip" href="#main">Skip to content</a>\n' + hd +
       '\n\n<main id="main">\n' + body + '\n</main>\n\n<footer class="foot">\n  <div class="wrap"><p><b>Reformed Atlas</b> · Soli Deo Gloria</p><p class="small"><a href="./">← Back to the full atlas</a> · ' + back +
