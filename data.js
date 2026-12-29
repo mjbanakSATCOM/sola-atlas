@@ -93,6 +93,7 @@ window.SOLA = {
     { y:1536, t:"Calvin's Institutes", d:"The first edition of John Calvin's Institutes of the Christian Religion is published in Basel. The same year he begins work in Geneva.", place:"geneva", src:"https://en.wikipedia.org/wiki/John_Calvin" },
     { y:1536, t:"Tyndale executed at Vilvoorde", d:"Betrayed by Henry Phillips, William Tyndale is seized at the English House in Antwerp in 1535 and held in the castle of Vilvoorde near Brussels for about a year and a half. Tried for Lutheran heresy, he is strangled and burned at the stake in October 1536. His last words were reported later as: \"Lord, open the King of England's eyes.\"", place:"vilvoorde", src:"https://en.wikipedia.org/wiki/William_Tyndale" },
     { y:1538, t:"Calvin in Strasbourg", d:"Expelled from Geneva after an Easter communion dispute, Calvin accepts Martin Bucer's invitation and pastors a church of French refugees in Strasbourg. There he publishes the reorganized second edition of the Institutes (1539) and marries Idelette de Bure (1540), then returns to Geneva on 13 September 1541.", place:"strasbourg", src:"https://en.wikipedia.org/wiki/John_Calvin" },
+    { y:1555, t:"Latimer and Ridley burned at Oxford", d:"During the Marian persecution under Mary I, Church of England bishops Hugh Latimer and Nicholas Ridley are tried for heresy at the University Church of St Mary the Virgin in Oxford and imprisoned in Bocardo Prison. On 16 October 1555, they are burned at the stake just outside the north city walls (where Broad Street now runs) for denying transubstantiation—five months before Archbishop Thomas Cranmer suffers the same fate there on 21 March 1556.", place:"oxford", src:"https://en.wikipedia.org/wiki/Oxford_Martyrs" },
     { y:1556, t:"Cranmer burned at Oxford", d:"Thomas Cranmer, Archbishop of Canterbury under Henry VIII and Edward VI, is burned for heresy under Mary I.", place:"oxford", src:"https://en.wikipedia.org/wiki/Thomas_Cranmer" },
     { y:1559, t:"Genevan Academy founded", d:"John Calvin founds the Academy of Geneva as a seminary run by the city's Company of Pastors, to train pastors and, in time, magistrates. Theodore Beza holds its chair of Greek and, after Calvin's death, theology too. The academy is the forerunner of today's University of Geneva.", place:"geneva", src:"https://en.wikipedia.org/wiki/University_of_Geneva" },
     { y:1560, t:"Scottish Reformation & Geneva Bible", d:"Scotland's Parliament adopts the Scots Confession, shaped by John Knox. English exiles publish the Geneva Bible.", place:"edinburgh", src:"https://en.wikipedia.org/wiki/John_Knox" },
@@ -111,8 +112,8 @@ window.SOLA = {
     oxford:{img:"./assets/places/oxford.jpg",lab:[-10,16,"end"],n:"Oxford",lon:-1.26,lat:51.75,note:"Wycliffe taught here; Latimer and Ridley (1555) and Cranmer (1556) were burned here."},
     london:{img:"./assets/places/london.jpg",lab:[-6,-8,"end"],n:"London",lon:-0.13,lat:51.51,note:"Reformation Parliament (1529–36) ended papal authority; Westminster Assembly (1643–53); centre of Puritan preaching and printing."},
     cambridge:{img:"./assets/places/cambridge.jpg",lab:[10,-8,"start"],n:"Cambridge",lon:0.12,lat:52.2,note:"'Little Germany' reformers (Bilney, Latimer, Frith) met here in the 1520s; later William Perkins taught here."},
-    canterbury:{lab:[-6,22,"end"],n:"Canterbury",lon:1.08,lat:51.28,note:"Seat of Archbishop Cranmer; Becket's shrine destroyed in the Henrician Reformation."},
-    vilvoorde:{lab:[10,10,"start"],n:"Vilvoorde",lon:4.43,lat:50.93,note:"William Tyndale executed here, 1536."},
+    canterbury:{img:"./assets/places/canterbury.jpg",lab:[-6,22,"end"],n:"Canterbury",lon:1.08,lat:51.28,note:"Seat of Archbishop Cranmer; Becket's shrine destroyed in the Henrician Reformation."},
+    vilvoorde:{img:"./assets/places/vilvoorde.jpg",lab:[10,10,"start"],n:"Vilvoorde",lon:4.43,lat:50.93,note:"William Tyndale executed here, 1536."},
     bedford:{img:"./assets/places/bedford.jpg",lab:[-10,-8,"end"],n:"Bedford",lon:-0.47,lat:52.14,note:"John Bunyan's home and place of imprisonment."},
     edinburgh:{img:"./assets/places/edinburgh.jpg",n:"Edinburgh",lon:-3.19,lat:55.95,note:"John Knox preached at St Giles'; Scots Confession 1560."},
     dordrecht:{img:"./assets/places/dordrecht.jpg",n:"Dordrecht",lon:4.69,lat:51.81,note:"Synod of Dort, 1618–19."},
@@ -126,7 +127,7 @@ window.SOLA = {
     prague:{img:"./assets/places/prague.jpg",n:"Prague",lon:14.42,lat:50.08,note:"Jan Hus preached at the Bethlehem Chapel."},
     boston:{img:"./assets/places/boston.jpg",lab:[8,-10,"start"],n:"Boston",lon:-71.06,lat:42.36,note:"Massachusetts Bay Colony, founded by Puritans in 1630.",ne:true},
     northampton:{img:"./assets/places/northampton.jpg",lab:[-8,20,"middle"],n:"Northampton, MA",lon:-72.64,lat:42.33,note:"Jonathan Edwards' pulpit, 1726–50; Northampton revival 1734–35.",ne:true},
-    enfield:{lab:[8,14,"start"],n:"Enfield, CT",lon:-72.59,lat:41.98,note:"Edwards preached 'Sinners in the Hands of an Angry God' here, 8 July 1741.",ne:true}
+    enfield:{img:"./assets/places/enfield.jpg",lab:[8,14,"start"],n:"Enfield, CT",lon:-72.59,lat:41.98,note:"Edwards preached 'Sinners in the Hands of an Angry God' here, 8 July 1741.",ne:true}
   },
   people: [
     { id:"wycliffe", n:"John Wycliffe", d:"c. 1330–1384", role:"Oxford scholar", bio:"Attacked church wealth and papal authority and backed translating the Bible into English. Often called the 'Morning Star of the Reformation.'", src:"https://en.wikipedia.org/wiki/John_Wycliffe" },

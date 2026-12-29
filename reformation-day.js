@@ -44,7 +44,7 @@
     build();document.documentElement.classList.add('refday');document.body.classList.add('refday');
     var k=document.querySelector('#top .kicker');if(k&&origKicker===null){origKicker=k.innerHTML;k.textContent='October 31 · Happy Reformation Day · 1517'}
     var v=document.querySelector('#top .hero-theses-video');
-    if(v&&origVideo===null){origVideo=v.getAttribute('src');exists('./assets/refday-celebrate.mp4?v=2',function(ok){if(ok&&document.documentElement.classList.contains('refday')){v.src='./assets/refday-celebrate.mp4?v=2';v.muted=true;v.loop=true;v.play&&v.play().catch(function(){})}})}
+    if(v&&origVideo===null){origVideo=v.getAttribute('src');exists('./assets/refday-celebrate.mp4?v=3',function(ok){if(ok&&document.documentElement.classList.contains('refday')){v.src='./assets/refday-celebrate.mp4?v=3';v.muted=true;v.loop=true;v.play&&v.play().catch(function(){})}})}
   }
   function off(){
     document.documentElement.classList.remove('refday');document.body.classList.remove('refday');
